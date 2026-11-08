@@ -1,0 +1,48 @@
+> locate biome biomeswevegone:shattered_glacier
+The nearest biomeswevegone:shattered_glacier is at [-3839, 66, 3157] (5272 blocks away)
+
+
+> locate biome biomeswevegone:tropical_rainforest
+The nearest biomeswevegone:tropical_rainforest is at [33, 66, -683] (181 blocks away)
+
+
+> locate biome biomeswevegone:atacama_outback
+The nearest biomeswevegone:atacama_outback is at [-351, 66, -1227] (719 blocks away)
+
+
+> locate biome biomeswevegone:cypress_swamplands
+The nearest biomeswevegone:cypress_swamplands is at [1665, 66, -1899] (2214 blocks away)
+
+
+> locate biome biomeswevegone:sakura_grove
+The nearest biomeswevegone:sakura_grove is at [-895, 66, 1205] (1933 blocks away)
+
+
+> locate biome biomeswevegone:red_rock_valley
+The nearest biomeswevegone:red_rock_valley is at [-255, 66, -715] (226 blocks away)
+
+
+> locate biome biomeswevegone:baobab_savanna
+The nearest biomeswevegone:baobab_savanna is at [353, 66, -843] (532 blocks away)
+
+
+> locate biome biomeswevegone:howling_peaks
+The nearest biomeswevegone:howling_peaks is at [2497, 66, 2005] (3643 blocks away)
+
+
+> locate biome minecraft:plains
+The nearest minecraft:plains is at [545, 66, -875] (715 blocks away)
+
+
+> locate structure biomeswevegone:villages
+There is no structure with type "biomeswevegone:villages"
+
+
+> locate structure biomeswevegone:sharpened_rocks
+There is no structure with type "biomeswevegone:sharpened_rocks"
+
+
+> locate structure biomeswevegone:lush_arch
+The nearest biomeswevegone:lush_arch is at [-208, ~, -496] (127 blocks away)
+
+

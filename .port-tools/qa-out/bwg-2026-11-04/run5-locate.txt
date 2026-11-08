@@ -1,0 +1,28 @@
+> locate biome biomeswevegone:sakura_grove
+The nearest biomeswevegone:sakura_grove is at [816, 72, -1584] (2131 blocks away)
+
+
+> locate biome biomeswevegone:crag_gardens
+The nearest biomeswevegone:crag_gardens is at [-880, 72, -240] (385 blocks away)
+
+
+> locate structure biomeswevegone:village/salem
+The nearest biomeswevegone:village/salem is at [-5072, ~, 4160] (6102 blocks away)
+
+
+> locate structure biomeswevegone:village/skyris
+The nearest biomeswevegone:village/skyris is at [-4672, ~, -5824] (7124 blocks away)
+
+
+> locate structure biomeswevegone:village/forgotten
+The nearest biomeswevegone:village/forgotten is at [1232, ~, -2352] (2989 blocks away)
+
+
+> locate structure biomeswevegone:village/swamp
+The nearest biomeswevegone:village/swamp is at [-2864, ~, -3264] (3990 blocks away)
+
+
+> list
+There are 0 of a max of 20 players online: 
+
+

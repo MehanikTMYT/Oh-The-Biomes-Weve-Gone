@@ -1,0 +1,23 @@
+phase=run1 started=yes rundir=NeoForge/run
+coords=-3839, 66, 3157;33, 66, -683;-351, 66, -1227;1665, 66, -1899
+killed leftover run
+run1: started=yes saved=yes
+phase=run2 started=yes rundir=NeoForge/run
+killed leftover run
+run2: started=yes saved=yes
+phase=run3 started=yes rundir=NeoForge/run
+coords=816, 136, -2960;-1136, 72, -656;-976, 72, 528;-112, 72, -624
+killed leftover run
+run3: started=yes saved=yes
+phase=run4 started=yes rundir=NeoForge/run
+killed leftover run
+run4: started=yes saved=yes
+phase=run5 started=yes rundir=NeoForge/run
+killed leftover run
+run5: started=yes saved=yes
+kill 1074589
+kill 1075298
+client stopped
+phase=spawn started=yes rundir=NeoForge/run
+killed leftover run
+spawn: started=yes saved=yes
